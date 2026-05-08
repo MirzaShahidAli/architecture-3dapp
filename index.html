@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
 <div id="cursor"></div>
 <div id="cursor-ring"></div>
 <div id="progress"></div>
@@ -17,7 +18,7 @@
   <div class="ld-logo">Forma</div>
   <div class="ld-track"><div class="ld-fill" id="ld-fill"></div></div>
   <div class="ld-num" id="ld-num">0</div>
-  <div class="ld-status" id="ld-status">Loading city model…</div>
+  <div class="ld-status" id="ld-status">Loading model…</div>
 </div>
 <div id="curtain">
   <div class="c-panel"></div>
@@ -26,7 +27,6 @@
   <div class="c-panel"></div>
   <div class="c-panel"></div>
 </div>
-
 <canvas id="bg-canvas"></canvas>
 <div id="canvas-vignette"></div>
 <div id="noise"></div>
@@ -39,18 +39,55 @@
     <li><a href="#contact">Contact</a></li>
   </ul>
   <a href="#contact" class="nav-cta">Inquire</a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
 </nav>
 
+<div id="mobile-menu">
+  <div class="mm-bg"></div>
+  <nav class="mm-nav">
+    <div class="mm-top">
+      <div class="nav-logo mm-logo">Forma</div>
+      <button class="hamburger is-open" id="hamburger-close" aria-label="Close menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <ul class="mm-links">
+      <li><a href="#hero"       class="mm-link" data-num="01">Home</a></li>
+      <li><a href="#about"      class="mm-link" data-num="02">Studio</a></li>
+      <li><a href="#projects"   class="mm-link" data-num="03">Work</a></li>
+      <li><a href="#philosophy" class="mm-link" data-num="04">Vision</a></li>
+      <li><a href="#process"    class="mm-link" data-num="05">Process</a></li>
+      <li><a href="#awards"     class="mm-link" data-num="06">Awards</a></li>
+      <li><a href="#contact"    class="mm-link" data-num="07">Contact</a></li>
+    </ul>
+    <div class="mm-footer">
+      <div class="mm-offices">
+        <span>London</span>
+        <span>Oslo</span>
+        <span>Dubai</span>
+      </div>
+      <a href="mailto:studio@forma.com" class="mm-email">studio@forma.com</a>
+    </div>
+  </nav>
+</div>
+
 <div id="section-nav">
-  <div class="snav-dot active" data-label="Home"    onclick="goTo('hero')"></div>
-  <div class="snav-dot"        data-label="Studio"  onclick="goTo('about')"></div>
-  <div class="snav-dot"        data-label="Work"    onclick="goTo('projects')"></div>
-  <div class="snav-dot"        data-label="Vision"  onclick="goTo('philosophy')"></div>
-  <div class="snav-dot"        data-label="Contact" onclick="goTo('contact')"></div>
+  <div class="snav-dot active" data-label="Home"      onclick="goTo('hero')"></div>
+  <div class="snav-dot"        data-label="Studio"    onclick="goTo('about')"></div>
+  <div class="snav-dot"        data-label="Work"      onclick="goTo('projects')"></div>
+  <div class="snav-dot"        data-label="Vision"    onclick="goTo('philosophy')"></div>
+  <div class="snav-dot"        data-label="Process"   onclick="goTo('process')"></div>
+  <div class="snav-dot"        data-label="Awards"    onclick="goTo('awards')"></div>
+  <div class="snav-dot"        data-label="Contact"   onclick="goTo('contact')"></div>
 </div>
 
 <div id="scroll-container">
-
   <section id="hero">
     <div class="hero-eyebrow">Architecture Studio — Est. 2009</div>
     <h1 class="hero-headline">
@@ -63,9 +100,8 @@
       <span class="scroll-line"></span>
       Scroll to explore
     </div>
-    <div class="hero-number">01 / 05</div>
+    <div class="hero-number">01 / 07</div>
   </section>
-
   <section id="about">
     <div class="section-label">The Studio</div>
     <div class="about-grid">
@@ -84,7 +120,6 @@
       </div>
     </div>
   </section>
-
   <section id="projects">
     <div class="projects-header">
       <h2 class="projects-title">Selected<br><em style="font-family:var(--font-display);font-style:italic;color:var(--gold)">Work</em></h2>
@@ -99,14 +134,85 @@
       <div class="project-item"><span class="project-num">06</span><span class="project-name">Limon Chapel</span><span class="project-meta">Sacred — Oaxaca, MX — 2020</span><span class="project-arrow">→</span></div>
     </div>
   </section>
-
   <section id="philosophy">
     <div class="section-label">Our Vision</div>
     <blockquote class="philosophy-quote">"Architecture is not about space. It is about <em>time</em> — the time before a building stands, and the centuries that unfold within it."</blockquote>
     <p class="philosophy-attr">— Forma Manifesto, 2009</p>
   </section>
-
-  <section id="contact">
+  <section id="process" class="static-section">
+    <div class="section-label">How We Work</div>
+    <div class="process-inner">
+      <div class="process-heading-wrap">
+        <h2 class="process-heading">Our<br><em>Process.</em></h2>
+        <p class="process-intro">Every building we create follows a rigorous creative journey — from first conversation to final stone.</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-num">01</div>
+          <div class="step-line"></div>
+          <div class="step-title">Discovery</div>
+          <div class="step-desc">We begin by listening. Site visits, deep briefs, and a clear understanding of how the space will live over decades.</div>
+        </div>
+        <div class="process-step">
+          <div class="step-num">02</div>
+          <div class="step-line"></div>
+          <div class="step-title">Concept</div>
+          <div class="step-desc">Sketch to model, material to mood. We explore form through drawing, physical modelling, and spatial narrative.</div>
+        </div>
+        <div class="process-step">
+          <div class="step-num">03</div>
+          <div class="step-line"></div>
+          <div class="step-title">Design</div>
+          <div class="step-desc">Technical development. Structure, services, and sustainability are woven seamlessly into the architectural vision.</div>
+        </div>
+        <div class="process-step">
+          <div class="step-num">04</div>
+          <div class="step-line"></div>
+          <div class="step-title">Delivery</div>
+          <div class="step-desc">On-site precision. We remain involved from groundbreak to handover, ensuring the vision survives construction.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="awards" class="static-section awards-section">
+    <div class="section-label">Recognition</div>
+    <div class="awards-inner">
+      <h2 class="awards-heading">Built to<br>be <em>remembered.</em></h2>
+      <div class="awards-grid">
+        <div class="award-item">
+          <div class="award-year">2024</div>
+          <div class="award-name">RIBA National Award</div>
+          <div class="award-project">Carrara Residence — Tuscany</div>
+        </div>
+        <div class="award-item">
+          <div class="award-year">2023</div>
+          <div class="award-name">Stirling Prize Longlisted</div>
+          <div class="award-project">Meridian Cultural Centre — Oslo</div>
+        </div>
+        <div class="award-item">
+          <div class="award-year">2023</div>
+          <div class="award-name">Architizer A+ Award</div>
+          <div class="award-project">The Basalt House — Iceland</div>
+        </div>
+        <div class="award-item">
+          <div class="award-year">2022</div>
+          <div class="award-name">BREEAM Outstanding</div>
+          <div class="award-project">Thornfield Office Campus — London</div>
+        </div>
+        <div class="award-item">
+          <div class="award-year">2021</div>
+          <div class="award-name">World Architecture Festival</div>
+          <div class="award-project">Salt Pavilion — Dubai</div>
+        </div>
+        <div class="award-item">
+          <div class="award-year">2020</div>
+          <div class="award-name">Aga Khan Award</div>
+          <div class="award-project">Limon Chapel — Oaxaca</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="static-section">
     <div class="section-label">Begin a conversation</div>
     <h2 class="contact-heading">Let's<br>build<br><em>together.</em></h2>
     <div class="contact-row">
@@ -123,8 +229,8 @@
     <span>© 2025 Forma Architecture Studio</span>
     <span>Privacy — Terms — Careers</span>
   </footer>
-</div>
 
+</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
@@ -132,6 +238,5 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
 <script src="script.js"></script>
-
 </body>
 </html>
